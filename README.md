@@ -5,14 +5,13 @@ Welcome to my GitHub profile! I'm a passionate Computer Science student with a l
 ## 🚀 About Me
 
 - 🎓 **B.E Computer Science & Engineering** student at Ramaiah Institute of Technology, Bengaluru (2023-2027)
-- 📊 **Academic Excellence**: CGPA 9.52/10.0
-- 🌱 Currently learning: **Advanced Data Structures, MERN Stack, Mobile Development**
-- 👯 Looking to collaborate on: **Open source projects, hackathons, and innovative web/mobile applications**
+- 📊 **Academic Excellence**: CGPA 9.32/10.0
+- 🌱 Currently learning: **Advanced Data Structures, MERN Stack**
 
 ## 🛠️ Tech Stack & Skills
 
 ### Languages
-![Languages](https://skillicons.dev/icons?i=python,c,java,javascript,r,dart)
+![Languages](https://skillicons.dev/icons?i=python,c,java,javascript)
 
 ### Frontend & Mobile
 ![Frontend](https://skillicons.dev/icons?i=html,css,javascript,react,flutter)
@@ -21,20 +20,14 @@ Welcome to my GitHub profile! I'm a passionate Computer Science student with a l
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase)
 
 ### Tools & Platforms
-![Tools](https://skillicons.dev/icons?i=vscode,git,github,linux,androidstudio,idea,eclipse)
-
-### Libraries & Frameworks
-- **Data Science**: NumPy, Pandas, Matplotlib
-- **Mobile Development**: Flutter, Dart
-- **Backend**: Express.js, Node.js
-- **Database**: MongoDB, Firebase
+![Tools](https://skillicons.dev/icons?i=vscode,git,github,postman,figma)
 
 ## 🏆 Achievements & Recognition
 
 - 🥇 **Best Female Team** - Hackventure 2024 (ACM organized)
+- 🥉 **Among Top 15 Finalist teams** - HackSky 2025 (KasperSky organized cybersecurity hackathon)
 - 🥉 **3rd Place** - CodeRIT Republic Day competitive programming contest
 - 👩‍💼 **Second Year Representative** - CodeRIT (2025)
-- 📈 **Academic Excellence**: JEE Mains 96.2%ile, 12th Grade 95%, 10th Grade 97.4
 
 ## 📈 GitHub Stats
 
@@ -47,20 +40,11 @@ Welcome to my GitHub profile! I'm a passionate Computer Science student with a l
 [![HackerRank](https://img.shields.io/badge/-HackerRank-2EC866?style=flat-square&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/mishkatiwari2004)
 [![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=LeetCode&logoColor=black)](https://leetcode.com/u/mishhkaa/)
 
-## 🎓 Education
-
-**B.E in Computer Science & Engineering**  
-*Ramaiah Institute of Technology, Bengaluru (2023-2027)*  
-**CGPA**: 9.52/10.0
-
-**Coursework**: Data Structures & Algorithms, OOP Concepts, Data Communication & Networking
-
 ## 🌟 Current Focus
 
 - 🚀 Building full-stack applications with MERN stack
 - 🧮 Mastering Data Structures and Algorithms
 - 🏆 Participating in competitive programming contests
-- 👩‍💻 Contributing to open source projects
 
 ## 🔗 Connect with Me
 
