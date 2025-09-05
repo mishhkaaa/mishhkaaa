@@ -6,7 +6,7 @@ Welcome to my GitHub profile! I'm a passionate Computer Science student with a l
 
 - 🎓 **B.E Computer Science & Engineering** student at Ramaiah Institute of Technology, Bengaluru (2023-2027)
 - 📊 **Academic Excellence**: CGPA 9.32/10.0
-- 🌱 Currently learning: **Advanced Data Structures, MERN Stack**
+- 🌱 Currently learning: **Data Structures and Algorithms, MERN Stack**
 
 ## 🛠️ Tech Stack & Skills
 
